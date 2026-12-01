@@ -1,15 +1,7 @@
-# AuraNet-Health
+﻿# AuraNet-Health
 
-## About
-AuraNet-Health is a project focused on healthcare technology.
+Vision-only monitor (RAM++ ONNX INT8).
 
-## Project Goals
-- Provide useful healthcare solutions.
-- Organize and manage health-related data.
-- Improve healthcare services using technology.
+Place am_plus_visual_384_int8.onnx and am_plus_tagging_head.pth next to story_monitor.py. Then run:
 
-## Technologies
-To be updated.
-
-## Team
-Contributors working on AuraNet-Health.
+python3 -m venv .venv && source .venv/bin/activate && pip install torch torchvision onnxruntime opencv-python pillow timm transformers && python story_monitor.py
