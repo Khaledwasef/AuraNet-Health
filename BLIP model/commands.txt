@@ -1,0 +1,11 @@
+commands
+1-python blip_test.py n1.jpeg --quant
+2-python blip_vqa.py n1.jpeg --quant
+3-python pi_monitor.py -- python blip_vqa_v2.py l.jpg --quant
+4-python eval_blip.py --make-template room.jpg l.jpg n.jpeg n1.jpeg   ---> auto rate
+5-python eval_blip.py   --> manual rate
+6-python camera_monitor.py --interval 5 --alert-after 30
+7-python camera_monitor.py --image l.jpg --alert-after 10 --interval 2 --max-minutes 1
+8-python blip_vqa_fast.py l.jpg --check 
+-cd /d "C:\Users\nayel\OneDrive\Desktop\BLIP model"
+dir

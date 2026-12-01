@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+pillow
+psutil
+numpy
+# optional: for camera_monitor.py with a USB camera
+# opencv-python-headless
+# optional: for InstructBLIP in 4-bit
+# bitsandbytes
+# accelerate

@@ -1,0 +1,28 @@
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# model weights / caches (downloaded from Hugging Face automatically)
+*.bin
+*.safetensors
+*.pt
+*.pth
+.cache/
+huggingface/
+
+# private data: photos of people / your home, results, logs
+*.jpg
+*.jpeg
+*.png
+ground_truth.csv
+results.csv
+eval_results.csv
+monitor_log.csv
+pi_monitor.csv
+pi_summary.csv
+alerts/
+alerts.log
+out_*.txt
+*.xlsx
